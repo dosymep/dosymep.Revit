@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="dosymep_Bim4Everyone_ElementExtensions" data-uid="dosymep.Bim4Everyone.ElementExtensions" class="text-break">
-Class ElementExtensions  
+    <span dir="auto">Class ElementExtensions</span>
+  
   </h1>
 
   <div class="facts text-secondary">
@@ -153,10 +160,10 @@ Class ElementExtensions
 </h2>
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParam*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParam*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_GetParam_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParam(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam)">
-  GetParam(Element, RevitParam)
+    <span dir="auto">GetParam(Element, RevitParam)</span>
   
   </h3>
 
@@ -195,10 +202,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValue*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValue*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_GetParamValue_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValue(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam)">
-  GetParamValue(Element, RevitParam)
+    <span dir="auto">GetParamValue(Element, RevitParam)</span>
   
   </h3>
 
@@ -237,10 +244,57 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParamValueOrDefault_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValueOrDefault*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValue*" data-overload></a>
+
+  <h3 id="dosymep_Bim4Everyone_ElementExtensions_GetParamValue__1_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValue``1(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam)">
+    <span dir="auto">GetParamValue&lt;T&gt;(Element, RevitParam)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Возвращает значение параметра элемента.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static T GetParamValue&lt;T&gt;(this Element element, RevitParam revitParam)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>element</code> <span class="xref">Element</span></dt>
+    <dd><p>Элемент.</p>
+</dd>
+    <dt><code>revitParam</code> <a class="xref" href="dosymep.Bim4Everyone.RevitParam.html">RevitParam</a></dt>
+    <dd><p>Параметр Revit.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">T</span></dt>
+    <dd><p>Возвращает значение параметра элемента.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>T</code></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParamValueOrDefault_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValueOrDefault*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_GetParamValueOrDefault_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_System_Object_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValueOrDefault(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam,System.Object)">
-  GetParamValueOrDefault(Element, RevitParam, object)
+    <span dir="auto">GetParamValueOrDefault(Element, RevitParam, object)</span>
   
   </h3>
 
@@ -282,10 +336,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParamValueOrDefault_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValueOrDefault*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParamValueOrDefault_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValueOrDefault*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_GetParamValueOrDefault__1_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam___0_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValueOrDefault``1(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam,``0)">
-  GetParamValueOrDefault&lt;T&gt;(Element, RevitParam, T)
+    <span dir="auto">GetParamValueOrDefault&lt;T&gt;(Element, RevitParam, T)</span>
   
   </h3>
 
@@ -332,10 +386,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParamValueString_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValueString*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParamValueString_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValueString*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_GetParamValueString_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValueString(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam)">
-  GetParamValueString(Element, RevitParam)
+    <span dir="auto">GetParamValueString(Element, RevitParam)</span>
   
   </h3>
 
@@ -374,10 +428,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParamValueStringOrDefault_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValueStringOrDefault*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParamValueStringOrDefault_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValueStringOrDefault*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_GetParamValueStringOrDefault_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_System_String_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValueStringOrDefault(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam,System.String)">
-  GetParamValueStringOrDefault(Element, RevitParam, string)
+    <span dir="auto">GetParamValueStringOrDefault(Element, RevitParam, string)</span>
   
   </h3>
 
@@ -419,57 +473,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_GetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValue*"></a>
-
-  <h3 id="dosymep_Bim4Everyone_ElementExtensions_GetParamValue__1_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.GetParamValue``1(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam)">
-  GetParamValue&lt;T&gt;(Element, RevitParam)
-  
-  </h3>
-
-  <div class="markdown level1 summary"><p>Возвращает значение параметра элемента.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static T GetParamValue&lt;T&gt;(this Element element, RevitParam revitParam)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>element</code> <span class="xref">Element</span></dt>
-    <dd><p>Элемент.</p>
-</dd>
-    <dt><code>revitParam</code> <a class="xref" href="dosymep.Bim4Everyone.RevitParam.html">RevitParam</a></dt>
-    <dd><p>Параметр Revit.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><span class="xref">T</span></dt>
-    <dd><p>Возвращает значение параметра элемента.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Type Parameters</h4>
-  <dl class="parameters">
-    <dt><code>T</code></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-  <a id="dosymep_Bim4Everyone_ElementExtensions_IsExistsParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.IsExistsParam*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_IsExistsParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.IsExistsParam*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_IsExistsParam_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.IsExistsParam(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam)">
-  IsExistsParam(Element, RevitParam)
+    <span dir="auto">IsExistsParam(Element, RevitParam)</span>
   
   </h3>
 
@@ -508,10 +515,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_IsExistsParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.IsExistsParamValue*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_IsExistsParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.IsExistsParamValue*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_IsExistsParamValue_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.IsExistsParamValue(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam)">
-  IsExistsParamValue(Element, RevitParam)
+    <span dir="auto">IsExistsParamValue(Element, RevitParam)</span>
   
   </h3>
 
@@ -550,10 +557,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_IsReadOnlyParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.IsReadOnlyParam*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_IsReadOnlyParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.IsReadOnlyParam*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_IsReadOnlyParam_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.IsReadOnlyParam(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam)">
-  IsReadOnlyParam(Element, RevitParam)
+    <span dir="auto">IsReadOnlyParam(Element, RevitParam)</span>
   
   </h3>
 
@@ -592,10 +599,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_RemoveParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.RemoveParamValue*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_RemoveParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.RemoveParamValue*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_RemoveParamValue_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.RemoveParamValue(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam)">
-  RemoveParamValue(Element, RevitParam)
+    <span dir="auto">RemoveParamValue(Element, RevitParam)</span>
   
   </h3>
 
@@ -634,10 +641,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_Autodesk_Revit_DB_Element_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam,Autodesk.Revit.DB.Element)">
-  SetParamValue(Element, RevitParam, Element)
+    <span dir="auto">SetParamValue(Element, RevitParam, Element)</span>
   
   </h3>
 
@@ -673,10 +680,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_Autodesk_Revit_DB_ElementId_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam,Autodesk.Revit.DB.ElementId)">
-  SetParamValue(Element, RevitParam, ElementId)
+    <span dir="auto">SetParamValue(Element, RevitParam, ElementId)</span>
   
   </h3>
 
@@ -712,10 +719,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_Autodesk_Revit_DB_Parameter_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam,Autodesk.Revit.DB.Parameter)">
-  SetParamValue(Element, RevitParam, Parameter)
+    <span dir="auto">SetParamValue(Element, RevitParam, Parameter)</span>
   
   </h3>
 
@@ -751,10 +758,49 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*" data-overload></a>
+
+  <h3 id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_dosymep_Bim4Everyone_RevitParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam,dosymep.Bim4Everyone.RevitParam)">
+    <span dir="auto">SetParamValue(Element, RevitParam, RevitParam)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Устанавливает значение параметра по значению другого параметра.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void SetParamValue(this Element element, RevitParam leftRevitParam, RevitParam rightRevitParam)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>element</code> <span class="xref">Element</span></dt>
+    <dd><p>Элемент.</p>
+</dd>
+    <dt><code>leftRevitParam</code> <a class="xref" href="dosymep.Bim4Everyone.RevitParam.html">RevitParam</a></dt>
+    <dd><p>Параметр в который присваивается значение.</p>
+</dd>
+    <dt><code>rightRevitParam</code> <a class="xref" href="dosymep.Bim4Everyone.RevitParam.html">RevitParam</a></dt>
+    <dd><p>Параметр значение которого присваивается.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_System_Double_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam,System.Double)">
-  SetParamValue(Element, RevitParam, double)
+    <span dir="auto">SetParamValue(Element, RevitParam, double)</span>
   
   </h3>
 
@@ -790,10 +836,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_System_Int32_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam,System.Int32)">
-  SetParamValue(Element, RevitParam, int)
+    <span dir="auto">SetParamValue(Element, RevitParam, int)</span>
   
   </h3>
 
@@ -829,10 +875,10 @@ Class ElementExtensions
 
 
 
-  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*"></a>
+  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*" data-overload></a>
 
   <h3 id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_System_String_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam,System.String)">
-  SetParamValue(Element, RevitParam, string)
+    <span dir="auto">SetParamValue(Element, RevitParam, string)</span>
   
   </h3>
 
@@ -854,45 +900,6 @@ Class ElementExtensions
 </dd>
     <dt><code>paramValue</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
     <dd><p>Значение параметра Revit.</p>
-</dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-
-  <a id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue*"></a>
-
-  <h3 id="dosymep_Bim4Everyone_ElementExtensions_SetParamValue_Autodesk_Revit_DB_Element_dosymep_Bim4Everyone_RevitParam_dosymep_Bim4Everyone_RevitParam_" data-uid="dosymep.Bim4Everyone.ElementExtensions.SetParamValue(Autodesk.Revit.DB.Element,dosymep.Bim4Everyone.RevitParam,dosymep.Bim4Everyone.RevitParam)">
-  SetParamValue(Element, RevitParam, RevitParam)
-  
-  </h3>
-
-  <div class="markdown level1 summary"><p>Устанавливает значение параметра по значению другого параметра.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static void SetParamValue(this Element element, RevitParam leftRevitParam, RevitParam rightRevitParam)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>element</code> <span class="xref">Element</span></dt>
-    <dd><p>Элемент.</p>
-</dd>
-    <dt><code>leftRevitParam</code> <a class="xref" href="dosymep.Bim4Everyone.RevitParam.html">RevitParam</a></dt>
-    <dd><p>Параметр в который присваивается значение.</p>
-</dd>
-    <dt><code>rightRevitParam</code> <a class="xref" href="dosymep.Bim4Everyone.RevitParam.html">RevitParam</a></dt>
-    <dd><p>Параметр значение которого присваивается.</p>
 </dd>
   </dl>
 
