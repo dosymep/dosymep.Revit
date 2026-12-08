@@ -7,7 +7,6 @@
 
     <ItemGroup>
         <PackageVersion Include="OpenMcdf" Version="2.4.1"/>
-        <PackageVersion Include="DevExpress.Wpf" Version="21.2.3"/>
 
         <PackageVersion Include="Ninject" Version="3.3.6"/>
         <PackageVersion Include="Ninject.Extensions.ChildKernel" Version="3.3.0"/>

@@ -1,4 +1,4 @@
-using DevExpress.Mvvm.UI;
+using dosymep.WpfCore.SimpleServices;
 
 namespace dosymep.Bim4Everyone.SimpleServices.Configuration;
 
@@ -25,7 +25,7 @@ public sealed class NotificationSettings {
     /// </summary>
     public NotificationScreen? NotificationScreen {
         get => _configurationService.ReadEnum<NotificationScreen>("notification", "screen",
-            DevExpress.Mvvm.UI.NotificationScreen.Primary);
+            dosymep.WpfCore.SimpleServices.NotificationScreen.Primary);
         set => _configurationService.Write("notification", "screen", value.ToString());
     }
 
@@ -34,7 +34,7 @@ public sealed class NotificationSettings {
     /// </summary>
     public NotificationPosition? NotificationPosition {
         get => _configurationService.ReadEnum<NotificationPosition>("notification", "position",
-            DevExpress.Mvvm.UI.NotificationPosition.BottomRight);
+            dosymep.WpfCore.SimpleServices.NotificationPosition.BottomRight);
         set => _configurationService.Write("notification", "position", value.ToString());
     }
 

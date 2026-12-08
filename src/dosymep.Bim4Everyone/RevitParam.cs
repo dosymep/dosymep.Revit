@@ -5,6 +5,8 @@ using dosymep.Revit;
 using pyRevitLabs.Json;
 using pyRevitLabs.Json.Linq;
 
+using Binding = Autodesk.Revit.DB.Binding;
+
 namespace dosymep.Bim4Everyone;
 
 /// <summary>

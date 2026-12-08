@@ -19,13 +19,23 @@
             <Private>False</Private>
         </Reference>
 
-        <Reference Include="dosymep.Xpf.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>$(AppData)\pyRevit\Extensions\BIM4Everyone.lib\dosymep_libs\libs\dosymep.Xpf.Core.dll</HintPath>
+        <Reference Include="dosymep.WpfCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+            <HintPath>$(AppData)\pyRevit\Extensions\BIM4Everyone.lib\dosymep_libs\libs\dosymep.WpfCore.dll</HintPath>
             <Private>False</Private>
         </Reference>
 
-        <Reference Include="dosymep.Xpf.Core.Ninject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>$(AppData)\pyRevit\Extensions\BIM4Everyone.lib\dosymep_libs\libs\dosymep.Xpf.Core.Ninject.dll</HintPath>
+        <Reference Include="dosymep.WpfCore.Ninject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+            <HintPath>$(AppData)\pyRevit\Extensions\BIM4Everyone.lib\dosymep_libs\libs\dosymep.WpfCore.Ninject.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+
+        <Reference Include="dosymep.WpfUI.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+            <HintPath>$(AppData)\pyRevit\Extensions\BIM4Everyone.lib\dosymep_libs\libs\dosymep.WpfUI.Core.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+
+        <Reference Include="dosymep.WpfUI.Core.Ninject, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+            <HintPath>$(AppData)\pyRevit\Extensions\BIM4Everyone.lib\dosymep_libs\libs\dosymep.WpfUI.Core.Ninject.dll</HintPath>
             <Private>False</Private>
         </Reference>
 
@@ -68,11 +78,6 @@
         </PackageReference>
 
         <PackageReference Include="Serilog.Sinks.File">
-            <PrivateAssets>all</PrivateAssets>
-            <ExcludeAssets>runtime</ExcludeAssets>
-        </PackageReference>
-
-        <PackageReference Include="DevExpress.Wpf">
             <PrivateAssets>all</PrivateAssets>
             <ExcludeAssets>runtime</ExcludeAssets>
         </PackageReference>

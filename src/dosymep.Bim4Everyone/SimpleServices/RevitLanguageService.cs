@@ -4,6 +4,8 @@ using Autodesk.Revit.ApplicationServices;
 
 using dosymep.SimpleServices;
 
+using Application = Autodesk.Revit.ApplicationServices.Application;
+
 namespace dosymep.Bim4Everyone.SimpleServices;
 
 internal class RevitLanguageService : ILanguageService {

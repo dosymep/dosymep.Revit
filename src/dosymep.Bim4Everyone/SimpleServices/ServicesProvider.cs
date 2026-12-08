@@ -34,7 +34,7 @@ public static class ServicesProvider {
         Instance.Load(
             new RevitServicesModule(uiApplication),
             new SettingsServicesModule(),
-            new XtraServicesModule(),
+            new WpfUIServicesModule(),
             new SerilogServicesModule());
 
         Instance.UseJsonSerialization();

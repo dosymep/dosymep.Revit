@@ -9,6 +9,8 @@ using dosymep.SimpleServices;
 
 using Ninject.Modules;
 
+using Application = Autodesk.Revit.ApplicationServices.Application;
+
 namespace dosymep.Bim4Everyone.SimpleServices.ServicesModules;
 
 internal class RevitServicesModule : NinjectModule {
