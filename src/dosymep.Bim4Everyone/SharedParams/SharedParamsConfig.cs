@@ -833,6 +833,16 @@ public class SharedParamsConfig : RevitParamsConfig, ISharedParamsService {
         };
 
     /// <summary>
+    ///     ФОП_ВИС_Код аудитор
+    /// </summary>
+    public SharedParam VISAudytorCode { get; } =
+        new(nameof(VISAudytorCode), new Guid("744dce69-4662-4274-8cc0-c0a1fcdf47c5")) {
+            Name = "ФОП_ВИС_Код аудитор",
+            UnitType = SharedParam.GetUnitType(nameof(VISAudytorCode)),
+            StorageType = StorageType.String
+        };
+
+    /// <summary>
     ///     ФОП_ВИС_Обработка аудитор
     /// </summary>
     public SharedParam VISAudytorProcessing { get; } =
