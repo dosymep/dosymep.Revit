@@ -315,6 +315,14 @@ public class SharedParam : RevitParam {
                     return UnitType.UT_Number;
                 case nameof(SharedParamsConfig.VISPipeDuctReserve):
                     return UnitType.UT_Number;
+                case nameof(SharedParamsConfig.VISAudytorCode):
+                case nameof(SharedParamsConfig.VISAudytorProcessing):
+                case nameof(SharedParamsConfig.VISAudytorSectionalDevice):
+                case nameof(SharedParamsConfig.VISAudytorLengthDevice):
+                case nameof(SharedParamsConfig.VISAudytorSectionCount):
+                    return UnitType.UT_Number;
+                case nameof(SharedParamsConfig.VISAudytorLength):
+                    return UnitType.UT_Length;
                 case nameof(SharedParamsConfig.VISParamReplacementUnit):
                     return UnitType.UT_Number;
                 case nameof(SharedParamsConfig.VISParamReplacementManufacturer):
@@ -543,6 +551,14 @@ public class SharedParam : RevitParam {
                     return SpecTypeId.Number;
                 case nameof(SharedParamsConfig.VISPipeDuctReserve):
                     return SpecTypeId.Number;
+                case nameof(SharedParamsConfig.VISAudytorCode):
+                case nameof(SharedParamsConfig.VISAudytorProcessing):
+                case nameof(SharedParamsConfig.VISAudytorSectionalDevice):
+                case nameof(SharedParamsConfig.VISAudytorLengthDevice):
+                case nameof(SharedParamsConfig.VISAudytorSectionCount):
+                    return SpecTypeId.Number;
+                case nameof(SharedParamsConfig.VISAudytorLength):
+                    return SpecTypeId.Length;
                 case nameof(SharedParamsConfig.VISParamReplacementUnit):
                     return SpecTypeId.Number;
                 case nameof(SharedParamsConfig.VISParamReplacementManufacturer):
@@ -853,6 +869,16 @@ public class SharedParam : RevitParam {
                 return SpecTypeId.Number;
             case nameof(SharedParamsConfig.VISPipeDuctReserve):
                 return SpecTypeId.Number;
+            case nameof(SharedParamsConfig.VISAudytorProcessing):
+            case nameof(SharedParamsConfig.VISAudytorSectionalDevice):
+            case nameof(SharedParamsConfig.VISAudytorLengthDevice):
+                return SpecTypeId.Boolean.YesNo;
+            case nameof(SharedParamsConfig.VISAudytorSectionCount):
+                return SpecTypeId.Int.Integer;
+            case nameof(SharedParamsConfig.VISAudytorCode):
+                return SpecTypeId.String.Text;
+            case nameof(SharedParamsConfig.VISAudytorLength):
+                return SpecTypeId.Length;
             case nameof(SharedParamsConfig.VISParamReplacementUnit):
                 return SpecTypeId.String.Text;
             case nameof(SharedParamsConfig.VISParamReplacementManufacturer):

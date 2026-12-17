@@ -832,6 +832,65 @@ public class SharedParamsConfig : RevitParamsConfig, ISharedParamsService {
             StorageType = StorageType.Double
         };
 
+    /// <summary>
+    ///     ФОП_ВИС_Код аудитор
+    /// </summary>
+    public SharedParam VISAudytorCode { get; } =
+        new(nameof(VISAudytorCode), new Guid("744dce69-4662-4274-8cc0-c0a1fcdf47c5")) {
+            Name = "ФОП_ВИС_Код аудитор",
+            UnitType = SharedParam.GetUnitType(nameof(VISAudytorCode)),
+            StorageType = StorageType.String
+        };
+
+    /// <summary>
+    ///     ФОП_ВИС_Обработка аудитор
+    /// </summary>
+    public SharedParam VISAudytorProcessing { get; } =
+        new(nameof(VISAudytorProcessing), new Guid("2d6c515f-b196-4feb-978e-51da4c1eaead")) {
+            Name = "ФОП_ВИС_Обработка аудитор",
+            UnitType = SharedParam.GetUnitType(nameof(VISAudytorProcessing)),
+            StorageType = StorageType.Integer
+        };
+
+    /// <summary>
+    ///     ФОП_ВИС_Секционный прибор
+    /// </summary>
+    public SharedParam VISAudytorSectionalDevice { get; } =
+        new(nameof(VISAudytorSectionalDevice), new Guid("76f617dc-a28e-4963-a9df-ddf633700099")) {
+            Name = "ФОП_ВИС_Секционный прибор",
+            UnitType = SharedParam.GetUnitType(nameof(VISAudytorSectionalDevice)),
+            StorageType = StorageType.Integer
+        };
+
+    /// <summary>
+    ///     ФОП_ВИС_Прибор длина
+    /// </summary>
+    public SharedParam VISAudytorLengthDevice { get; } =
+        new(nameof(VISAudytorLengthDevice), new Guid("c931b4a4-489f-4564-9bfa-5f761e078c1a")) {
+            Name = "ФОП_ВИС_Прибор длина",
+            UnitType = SharedParam.GetUnitType(nameof(VISAudytorLengthDevice)),
+            StorageType = StorageType.Integer
+        };
+
+    /// <summary>
+    ///     ФОП_ВИС_Количество секций
+    /// </summary>
+    public SharedParam VISAudytorSectionCount { get; } =
+        new(nameof(VISAudytorSectionCount), new Guid("0c043dcc-550b-43c4-afc0-362721f624ba")) {
+            Name = "ФОП_ВИС_Количество секций",
+            UnitType = SharedParam.GetUnitType(nameof(VISAudytorSectionCount)),
+            StorageType = StorageType.Integer
+        };
+
+    /// <summary>
+    ///     ФОП_ВИС_Длина аудитор
+    /// </summary>
+    public SharedParam VISAudytorLength { get; } =
+        new(nameof(VISAudytorLength), new Guid("2bedef13-cc66-45e2-9c48-81b2d132e24c")) {
+            Name = "ФОП_ВИС_Длина аудитор",
+            UnitType = SharedParam.GetUnitType(nameof(VISAudytorLength)),
+            StorageType = StorageType.Double
+        };
 
     /// <summary>
     ///     ФОП_ВИС_Замена параметра_Единица измерения
