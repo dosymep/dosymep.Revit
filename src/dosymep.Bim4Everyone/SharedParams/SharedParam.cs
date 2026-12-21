@@ -1017,6 +1017,18 @@ public class SharedParam : RevitParam {
                 return SpecTypeId.String.Text;
             case nameof(SharedParamsConfig.MainParkingSpaceNumber):
                 return SpecTypeId.String.Text;
+            case nameof(SharedParamsConfig.VISAudytorProcessing):
+                return SpecTypeId.Boolean.YesNo;
+            case nameof(SharedParamsConfig.VISAudytorSectionalDevice):
+                return SpecTypeId.Boolean.YesNo;
+            case nameof(SharedParamsConfig.VISAudytorLengthDevice):
+                return SpecTypeId.Boolean.YesNo;
+            case nameof(SharedParamsConfig.VISAudytorSectionCount):
+                return SpecTypeId.Int.Integer;
+            case nameof(SharedParamsConfig.VISAudytorCode):
+                return SpecTypeId.String.Text;
+            case nameof(SharedParamsConfig.VISAudytorLength):
+                return SpecTypeId.Length;
             default:
                 throw new ArgumentException($"Не найден общий параметр с идентификатором \"{paramId}\".",
                     nameof(paramId));
