@@ -2294,5 +2294,15 @@ public class SharedParamsConfig : RevitParamsConfig, ISharedParamsService {
             StorageType = StorageType.Double
         };
 
+    /// <summary>
+    ///     ФОП_ВИС_Валидация
+    /// </summary>
+    public SharedParam VISAudytorValidation { get; } =
+        new(nameof(VISAudytorValidation), new Guid("9af75815-ef41-495a-ab6a-cc309b27564b")) {
+            Name = "ФОП_ВИС_Валидация",
+            UnitType = SharedParam.GetUnitType(nameof(VISAudytorValidation)),
+            StorageType = StorageType.Integer
+        };
+
 #endif
 }

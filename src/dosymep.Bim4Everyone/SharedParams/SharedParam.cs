@@ -1029,6 +1029,8 @@ public class SharedParam : RevitParam {
                 return SpecTypeId.String.Text;
             case nameof(SharedParamsConfig.VISAudytorLength):
                 return SpecTypeId.Length;
+            case nameof(SharedParamsConfig.VISAudytorValidation):
+                return SpecTypeId.Boolean.YesNo;
             default:
                 throw new ArgumentException($"Не найден общий параметр с идентификатором \"{paramId}\".",
                     nameof(paramId));
