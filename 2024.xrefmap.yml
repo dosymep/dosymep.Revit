@@ -4382,6 +4382,18 @@ references:
   commentId: Overload:dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorSectionalDevice
   fullName: dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorSectionalDevice
   nameWithType: SharedParamsConfig.VISAudytorSectionalDevice
+- uid: dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorValidation
+  name: VISAudytorValidation
+  href: api/2024/dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.html#dosymep_Bim4Everyone_SharedParams_SharedParamsConfig_VISAudytorValidation
+  commentId: P:dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorValidation
+  fullName: dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorValidation
+  nameWithType: SharedParamsConfig.VISAudytorValidation
+- uid: dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorValidation*
+  name: VISAudytorValidation
+  href: api/2024/dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.html#dosymep_Bim4Everyone_SharedParams_SharedParamsConfig_VISAudytorValidation_
+  commentId: Overload:dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorValidation
+  fullName: dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISAudytorValidation
+  nameWithType: SharedParamsConfig.VISAudytorValidation
 - uid: dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.VISCombinedName
   name: VISCombinedName
   href: api/2024/dosymep.Bim4Everyone.SharedParams.SharedParamsConfig.html#dosymep_Bim4Everyone_SharedParams_SharedParamsConfig_VISCombinedName
