@@ -19,22 +19,26 @@ public sealed class PackageModule : Module {
     }
 
     protected override async Task ExecuteAsync(IModuleContext context, CancellationToken cancellationToken) {
+        foreach(string revitVersion in _options.RevitVersions) {
+            string output = _options.GetOutputDirectory(revitVersion);
+            if(!Directory.Exists(output)) {
+                throw new DirectoryNotFoundException($"Build output was not found: {output}");
+            }
+        }
+
+        FolderPath source = context.Files.GetFolder(_options.BinDirectory);
         Directory.CreateDirectory(_options.ArtifactsDirectory);
 
-        foreach(string revitVersion in _options.RevitVersions) {
-            await PackageAsync(context, revitVersion, cancellationToken);
-        }
-    }
-
-    private async Task PackageAsync(IModuleContext context, string revitVersion, CancellationToken cancellationToken) {
-        FolderPath archivePath = context.Files.GetFolder(_options.GetArchivePath(revitVersion));
-
-        FolderPath source = context.Files.GetFolder(_options.GetOutputDirectory(revitVersion));
-        if(!source.Exists) {
-            throw new DirectoryNotFoundException($"Build output was not found: {source.Path}");
+        // upload-artifact creates the ZIP in GitHub Actions
+        if(context.Environment.BuildSystem.IsCI) {
+            await source.CopyToAsync(_options.ArtifactsDirectory, cancellationToken);
+            return;
         }
 
         await context.Files.Zip.CreateFromDirectoryAsync(
-            source, archivePath, CompressionLevel.Optimal, cancellationToken);
+            source,
+            context.Files.GetFolder(_options.ArchivePath),
+            CompressionLevel.Optimal,
+            cancellationToken);
     }
 }
