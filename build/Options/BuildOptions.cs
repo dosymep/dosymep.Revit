@@ -17,6 +17,7 @@ public sealed class BuildOptions {
 
     public string BinDirectory => Path.Combine(SolutionRoot, "bin");
     public string ArtifactsDirectory => Path.Combine(SolutionRoot, "artifacts");
+    public string ArchivePath => Path.Combine(ArtifactsDirectory, "dosymep.Revit.zip");
     public string TestResultsDirectory => Path.Combine(SolutionRoot, "TestResults");
 
     public string DocsOutput => Path.Combine(DocsDirectory, "_site");
@@ -39,10 +40,6 @@ public sealed class BuildOptions {
 
     public string GetDeployDirectory(string revitVersion) {
         return Path.Combine(Bim4EveryoneLibsPath, revitVersion);
-    }
-
-    public string GetArchivePath(string revitVersion) {
-        return Path.Combine(ArtifactsDirectory, $"dosymep.Revit.{revitVersion}.zip");
     }
 
     public IEnumerable<string> GetProjects() {

@@ -1,2 +1,5 @@
 <Project>
+    <PropertyGroup Condition="'$(RevitVersion)' != ''">
+        <AssemblyVersion>$(RevitVersion).2.4.0</AssemblyVersion>
+    </PropertyGroup>
 </Project>
