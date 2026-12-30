@@ -29,6 +29,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <GlobalPackageReference Include="Polyfill" Version="12.1.0" PrivateAssets="all"/>
+        <GlobalPackageReference Include="Polyfill" Version="12.2.0" PrivateAssets="all"/>
     </ItemGroup>
 </Project>
